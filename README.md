@@ -26,10 +26,10 @@ footer{background:#333;color:white;text-align:center;padding:10px}
 
 <section>
 <h2>Products</h2>
-<div class="product">Health Mix Powder – <span class="price">₹299</span></div>
-<div class="product">Choco Delight for Kids – <span class="price">₹349</span></div>
+<div class="product">Health Mix Powder – <span class="price">₹359</span></div>
+<div class="product">Choco Delight for Kids – <span class="price">₹399</span></div>
 <div class="product">Aadai Dosai Mix (3 Flavours) – <span class="price">₹199</span></div>
-<div class="product">Weight Loss Powder – <span class="price">₹399</span></div>
+<div class="product">Weight Loss Powder – <span class="price">₹499</span></div>
 </section>
 
 <section>
